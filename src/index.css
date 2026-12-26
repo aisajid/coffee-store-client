@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@theme {
+  --color-mint-500: oklch(0.72 0.11 178);
+  --color-btn-text: #331A15;
+  --color-btn-bg: #D2B48C;
+  --color-form-header: rgba(27, 26, 26, 0.8);
+  --color-form-bg: rgba(244, 243, 240, 1);
+  --color-eye-btn-bg: #D2B48C;
+  --color-edit-btn-bg: #3C393B;
+  --color-delete-btn-bg: rgba(234, 71, 68, 1);
+  
+}
